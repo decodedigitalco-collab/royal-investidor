@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep the referral experience on the index route with reusable registration dialog and shared business constants; this keeps all entry points on the same registration-first flow.
+- Community access uses an in-memory self-attestation after opening registration, not external verification; do not present the declaration as proof of account creation.
+- Store downloaded brand media as asset pointers and keep visual roles in the global token system; this preserves official branding without bundling large media.
