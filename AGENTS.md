@@ -33,3 +33,4 @@ use the editor.
 - Keep the referral experience on the index route with reusable registration dialog and shared business constants; this keeps all entry points on the same registration-first flow.
 - Community access uses an in-memory self-attestation after opening registration, not external verification; do not present the declaration as proof of account creation.
 - Store downloaded brand media as asset pointers and keep visual roles in the global token system; this preserves official branding without bundling large media.
+- External builds use Nitro's Vercel preset and Vercel proxies the asset-pointer path to the project's Lovable asset host; this preserves SSR and media without changing the in-editor preview.
