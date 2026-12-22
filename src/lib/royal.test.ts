@@ -19,6 +19,6 @@ describe("Royal Binary business rules", () => {
     expect(canAccessCommunity(true, true)).toBe(true);
   });
   it("keeps the supplied referral registration destination", () => {
-    expect(royal.registrationUrl).toBe("https://app.royalbinary.io/pt-BR/auth/sign-up?ref=lucasousa2204");
+    expect(royal.registrationUrl).toBe("https://app.royalbinary.io/pt-BR/auth/sign-up?ref=mateuslimacarvalho55");
   });
 });
